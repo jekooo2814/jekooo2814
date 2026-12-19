@@ -1,0 +1,64 @@
+name: Refresh profile assets
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      # Renders every theme into profile-summary-card-output/; only the two cards the README shows are kept.
+      - name: Generate language cards
+        uses: vn7n24fzkq/github-profile-summary-cards@7022eb6bd48de38b092f54110a8ff8185f2ac4a1 # v0.13.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: jekooo2814
+          EXCLUDE_REPOS: jekooo2814
+          AUTO_PUSH: false
+
+      - name: Collect language cards
+        run: |
+          mkdir -p assets
+          src=profile-summary-card-output
+          cp "$src/github/1-repos-per-language.svg" assets/repos-per-language.svg
+          cp "$src/github_dark/1-repos-per-language.svg" assets/repos-per-language-dark.svg
+          cp "$src/github/2-most-commit-language.svg" assets/most-commit-language.svg
+          cp "$src/github_dark/2-most-commit-language.svg" assets/most-commit-language-dark.svg
+
+      - name: Generate snake
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: jekooo2814
+          outputs: |
+            dist/snake.svg?palette=github-light
+            dist/snake-dark.svg?palette=github-dark
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Collect snake
+        run: |
+          # The snk container writes dist/ as root; reclaim it for the runner user.
+          sudo chown -R "$(id -u)":"$(id -g)" dist
+          cp dist/snake.svg assets/snake.svg
+          cp dist/snake-dark.svg assets/snake-dark.svg
+
+      - name: Commit refreshed assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          if git diff --cached --quiet; then
+            echo "Profile assets are already up to date."
+          else
+            git commit -m "chore: refresh profile assets"
+            git push
+          fi
