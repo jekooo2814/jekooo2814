@@ -25,13 +25,13 @@
 
 I'm **jeko** — I build focused tools for developers and for people who would rather click than code.
 
-- 🖥️ Building **[Better Terminal](https://github.com/jekooo2814/better-terminal)** — themes, welcome widgets, ASCII/ANSI art and Powerline prompts for Windows Terminal & WezTerm
+- 🖥️ Building **[Better Terminal](https://github.com/jekooo2814/better-terminal)** — themes, welcome widgets, ASCII/ANSI art and Powerline prompts for Windows Terminal & WezTerm · on npm as `better-terminal-cli`
 - 🌐 Building **[Port Browser Anything](https://github.com/jekooo2814/port-browser-anything)** — an AI-agent skill + CLI that brings games and apps to the browser
 - 📝 Built **[gdocs-mcp-noapi](https://github.com/jekooo2814/gdocs-mcp-noapi)** — an MCP server that reads and edits real Google Docs through a signed-in Chrome tab, with no API keys
 - ⚡ Interests: developer tools · AI agents & MCP · terminal customization · browser tech
 
 <p align="center">
-  <a href="https://github.com/jekooo2814/better-terminal"><img src="https://img.shields.io/badge/Better_Terminal-Windows_Terminal_%26_WezTerm-5391FE?style=for-the-badge" alt="Better Terminal" height="32" /></a>&nbsp;
+  <a href="https://github.com/jekooo2814/better-terminal"><img src="https://img.shields.io/badge/Better_Terminal-npx_better--terminal--cli-5391FE?style=for-the-badge&logo=npm&logoColor=white" alt="Better Terminal: npx better-terminal-cli" height="32" /></a>&nbsp;
   <a href="https://github.com/jekooo2814/port-browser-anything"><img src="https://img.shields.io/badge/Port_Browser_Anything-AI_skill_%2B_CLI-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="Port Browser Anything" height="32" /></a>
 </p>
 
@@ -51,7 +51,7 @@ I'm **jeko** — I build focused tools for developers and for people who would r
 
 | Project | What it does | Stack |
 | --- | --- | :---: |
-| **[🖥️&nbsp;Better&nbsp;Terminal](https://github.com/jekooo2814/better-terminal)** | Themes, welcome widgets, ASCII/ANSI art and Powerline prompts for Windows Terminal & WezTerm | ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square) |
+| **[🖥️&nbsp;Better&nbsp;Terminal](https://github.com/jekooo2814/better-terminal)** | Themes, welcome widgets, ASCII/ANSI art and Powerline prompts for Windows Terminal & WezTerm. Install with `npx better-terminal-cli` | ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square) [![npm](https://img.shields.io/npm/v/better-terminal-cli?style=flat-square&logo=npm&logoColor=white&label=npm&labelColor=555555&color=CB3837)](https://www.npmjs.com/package/better-terminal-cli) |
 | **[🌐&nbsp;Port&nbsp;Browser&nbsp;Anything](https://github.com/jekooo2814/port-browser-anything)** | AI-agent skill + zero-dependency CLI that ports games and apps to the browser. 41 engine recipes and a [live prompt builder](https://jekooo2814.github.io/port-browser-anything/) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white) |
 | **[📝&nbsp;gdocs&#8209;mcp&#8209;noapi](https://github.com/jekooo2814/gdocs-mcp-noapi)** | MCP server that reads and edits real Google Docs through a signed-in Chrome tab — no OAuth, no API keys, 43 tools | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![MCP](https://img.shields.io/badge/MCP-24292F?style=flat-square&logo=modelcontextprotocol&logoColor=white) |
 
