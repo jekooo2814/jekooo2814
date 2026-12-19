@@ -26,7 +26,7 @@ I'm **jeko** — I build focused tools for developers and for people who would r
 - 🖥️ Building **[Better Terminal](https://github.com/jekooo2814/better-terminal)** — themes, welcome widgets, ASCII/ANSI art and Powerline prompts for Windows Terminal & WezTerm
 - 🌐 Building **[Port Browser Anything](https://github.com/jekooo2814/port-browser-anything)** — an AI-agent skill + CLI that brings games and apps to the browser
 - 📝 Built **[gdocs-mcp-noapi](https://github.com/jekooo2814/gdocs-mcp-noapi)** — an MCP server that reads and edits real Google Docs through a signed-in Chrome tab, with no API keys
-- ⚡ Into: developer tools · AI agents & MCP · terminal customization · browser tech
+- ⚡ Interests: developer tools · AI agents & MCP · terminal customization · browser tech
 
 <p align="center">
   <a href="https://github.com/jekooo2814/better-terminal"><img src="https://img.shields.io/badge/Better_Terminal-Windows_Terminal_%26_WezTerm-5391FE?style=for-the-badge" alt="Better Terminal" height="32" /></a>&nbsp;
