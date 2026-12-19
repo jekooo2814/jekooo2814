@@ -16,6 +16,7 @@
 
 <p align="center">
   <a href="https://github.com/jekooo2814"><img src="https://img.shields.io/badge/GitHub-jekooo2814-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: jekooo2814" height="28" /></a>&nbsp;
+  <img src="https://img.shields.io/badge/Discord-jekooo______-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: jekooo___" height="28" />&nbsp;
   <a href="https://github.com/jekooo2814?tab=followers"><img src="https://img.shields.io/github/followers/jekooo2814?style=for-the-badge&label=Followers&labelColor=181717&color=2EA043&logo=github&logoColor=white" alt="GitHub followers" height="28" /></a>
 </p>
 
