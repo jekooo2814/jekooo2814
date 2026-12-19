@@ -30,8 +30,13 @@ I'm **jeko** — I build focused tools for developers and for people who would r
 
 <p align="center">
   <a href="https://github.com/jekooo2814/better-terminal"><img src="https://img.shields.io/badge/Better_Terminal-Windows_Terminal_%26_WezTerm-5391FE?style=for-the-badge" alt="Better Terminal" height="32" /></a>&nbsp;
-  <a href="https://github.com/jekooo2814/port-browser-anything"><img src="https://img.shields.io/badge/Port_Browser_Anything-AI_skill_%2B_CLI-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="Port Browser Anything" height="32" /></a>&nbsp;
-  <a href="https://github.com/jekooo2814/gdocs-mcp-noapi"><img src="https://img.shields.io/badge/gdocs--mcp--noapi-MCP_server-2EA043?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="gdocs-mcp-noapi" height="32" /></a>
+  <a href="https://github.com/jekooo2814/port-browser-anything"><img src="https://img.shields.io/badge/Port_Browser_Anything-AI_skill_%2B_CLI-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="Port Browser Anything" height="32" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/jekooo2814/gdocs-mcp-noapi"><img src="https://img.shields.io/badge/gdocs--mcp--noapi-MCP_server-2EA043?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="gdocs-mcp-noapi" height="32" /></a>&nbsp;
+  <a href="https://jekooo2814.github.io/port-browser-anything/"><img src="https://img.shields.io/badge/Prompt_builder-live-FF69B4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Port Browser Anything prompt builder (live)" height="32" /></a>&nbsp;
+  <a href="https://www.npmjs.com/package/port-browser-anything"><img src="https://img.shields.io/badge/npm-port--browser--anything-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm: port-browser-anything" height="32" /></a>
 </p>
 
 ## 🛠️ Languages & tools
@@ -44,9 +49,9 @@ I'm **jeko** — I build focused tools for developers and for people who would r
 
 | Project | What it does | Stack |
 | --- | --- | :---: |
-| **[🖥️ Better Terminal](https://github.com/jekooo2814/better-terminal)** | Themes, welcome widgets, ASCII/ANSI art and Powerline prompts for Windows Terminal & WezTerm | ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square) |
-| **[🌐 Port Browser Anything](https://github.com/jekooo2814/port-browser-anything)** | AI-agent skill + zero-dependency CLI that ports games and apps to the browser. 41 engine recipes and a [live prompt builder](https://jekooo2814.github.io/port-browser-anything/) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white) |
-| **[📝 gdocs-mcp-noapi](https://github.com/jekooo2814/gdocs-mcp-noapi)** | MCP server that reads and edits real Google Docs through a signed-in Chrome tab — no OAuth, no API keys, 43 tools | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![MCP](https://img.shields.io/badge/MCP-24292F?style=flat-square&logo=modelcontextprotocol&logoColor=white) |
+| **[🖥️&nbsp;Better&nbsp;Terminal](https://github.com/jekooo2814/better-terminal)** | Themes, welcome widgets, ASCII/ANSI art and Powerline prompts for Windows Terminal & WezTerm | ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square) |
+| **[🌐&nbsp;Port&nbsp;Browser&nbsp;Anything](https://github.com/jekooo2814/port-browser-anything)** | AI-agent skill + zero-dependency CLI that ports games and apps to the browser. 41 engine recipes and a [live prompt builder](https://jekooo2814.github.io/port-browser-anything/) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white) |
+| **[📝&nbsp;gdocs&#8209;mcp&#8209;noapi](https://github.com/jekooo2814/gdocs-mcp-noapi)** | MCP server that reads and edits real Google Docs through a signed-in Chrome tab — no OAuth, no API keys, 43 tools | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![MCP](https://img.shields.io/badge/MCP-24292F?style=flat-square&logo=modelcontextprotocol&logoColor=white) |
 
 See [all repositories](https://github.com/jekooo2814?tab=repositories) for more.
 
